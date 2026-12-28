@@ -19,17 +19,16 @@
   .gl { color: #555; }
   #err { color: #a00; margin-top: 10px; white-space: pre-wrap; }
 
-  /* Телефон: крупные элементы, закреплённая шапка, внутренний скролл */
+   /* Телефон: компактная шапка, вся высота уходит книге */
   @media (max-width: 600px) {
-    body { display: flex; flex-direction: column; height: 100vh; padding: 10px; margin: 0; }
-    .bar { margin-bottom: 8px; }
-    button { padding: 12px 20px; font-size: 17px; }
-    input[type=number] { width: 60px; height: 36px; font-size: 16px; }
-    .frag { padding: 6px 4px; }
-    #showpy, #showlist { transform: scale(1.4); margin: 0 8px; }
-    .zh-para { font-size: 30px; }
-    .book { flex: 1; overflow-y: auto; margin-bottom: 8px; }
-    #info { margin-top: 0; }
+    body { display: flex; flex-direction: column; height: 100vh; padding: 6px; margin: 0; }
+    .bar { gap: 6px; margin-bottom: 6px; }
+    button { padding: 7px 11px; font-size: 14px; }
+    input[type=number] { width: 48px; height: 30px; font-size: 15px; }
+    #showpy, #showlist { transform: none; margin: 0 2px; }
+    .zh-para { font-size: 26px; }
+    .book { flex: 1; overflow-y: auto; padding: 14px; line-height: 1.9; margin-bottom: 6px; }
+    #info { margin-top: 0; padding: 8px 10px; font-size: 15px; }
   }
 </style>
 </head>
